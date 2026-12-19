@@ -4,7 +4,7 @@ export default function Home() {
   const nav=useNavigate();
   // const hanuma=()=>{}
   return (
-    <div>Home
+    <div>this status is code
       <button onClick={()=>nav("/adi")}>About</button>
       <button onClick={()=>nav("/adithya")}>Product</button>
       <button onClick={()=>nav("/state")}>State</button>
